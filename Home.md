@@ -3,4 +3,7 @@
 
 ***
 
-* _**[Manually Deploy To Heroku](https://github.com/KGK06/Leech-Pro/wiki/Deploy-To-Heroku)**_
+* _**[Manually Deploy To Heroku](https://github.com/MaxxRider/Leech-Pro/wiki/Deploy-To-Heroku)**_
+
+
+***
