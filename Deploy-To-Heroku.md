@@ -52,5 +52,10 @@ https://gist.githubusercontent.com/username/gist-id/raw/config.env
   * Recommended to use 1 App in 1 Heroku account and Don't use bin/fake credits card, because your Heroku account will get banned.
   * Don't change/edit variables from Heroku if you want to change/edit do it in config.env from your gist.
 
+
+## HMMM 🐸 CONFUSED??? Check Tutorial:
+[![TUTORIAL](https://ibb.co/chC4RvH)](https://youtu.be/MJ5U9KHrZIk)
+
+
 ## CREDITS
   * [`Slam Team`](https://github.com/SlamDevs) For Giving An Example To Make GitHub Work Flows & Wiki 
