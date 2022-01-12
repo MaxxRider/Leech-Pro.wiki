@@ -54,7 +54,7 @@ https://gist.githubusercontent.com/username/gist-id/raw/config.env
 
 
 ## HMMM 🐸 CONFUSED??? Check Tutorial:
-[![TUTORIAL](https://ibb.co/chC4RvH)](https://youtu.be/MJ5U9KHrZIk)
+[![TUTORIAL Video](https://telegra.ph/file/c6ce98255c29e9bd8d08b.jpg)](https://youtu.be/MJ5U9KHrZIk)
 
 
 ## CREDITS
